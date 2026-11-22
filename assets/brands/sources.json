@@ -1,0 +1,117 @@
+{
+  "nimba": {
+    "source": "https://nimba224.shop/assets/mark.webp",
+    "local": "assets/brands/nimba.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "overtherailco": {
+    "source": "https://overtherailco-pi.vercel.app/icon.png",
+    "local": "assets/brands/overtherailco.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "friends-fam": {
+    "source": "https://friendsandfam.net/img/fnf.png",
+    "local": "assets/brands/friends-fam.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "new-batthez": {
+    "source": "https://newbatthez.vercel.app/NewB@Z_logo.png",
+    "local": "assets/brands/new-batthez.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "carlos-vinyl-siding": {
+    "source": "https://carlos-vinyl-siding.vercel.app/assets/carlos-vinyl-siding-green.png",
+    "local": "assets/brands/carlos-vinyl-siding.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "ma2k-impression": {
+    "source": "https://ma2k.vercel.app/assets/images/showcase/logo-reference.webp",
+    "local": "assets/brands/ma2k-impression.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "topknotch": {
+    "source": "https://topknotch.vercel.app/assets/logo.png",
+    "local": "assets/brands/topknotch.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "chef-dom-wise": {
+    "source": "https://chefdomwise.vercel.app/images/dom-wise-logo.png",
+    "local": "assets/brands/chef-dom-wise.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "hotbox-munchies": {
+    "source": "https://hotboxmunchies.vercel.app/images/logo.png",
+    "local": "assets/brands/hotbox-munchies.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "no-problemo": {
+    "source": "https://noproblemo-one.vercel.app/logo.png",
+    "local": "assets/brands/no-problemo.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "elore": {
+    "source": "https://elore-atelier.vercel.app/images/elore_white.png",
+    "local": "assets/brands/elore.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "longevity-co": {
+    "source": "https://longevityco.vercel.app/assets/site-logi.png",
+    "local": "assets/brands/longevity-co.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "deep-finds": {
+    "source": "https://deepfinds.vercel.app/assets/images/deepfinds-logo.png",
+    "local": "assets/brands/deep-finds.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "dr-shine-detailing": {
+    "source": "https://dr-detailing.vercel.app/assets/logo.png",
+    "local": "assets/brands/dr-shine-detailing.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "beyond-the-lense": {
+    "source": "https://beyond-thelens.com/assets/brand/logo.png",
+    "local": "assets/brands/beyond-the-lense.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "caliphornia-os": {
+    "source": "https://github.com/caliphsafe/caliphornia-os/blob/main/components/EmailWall.tsx",
+    "local": "assets/brands/caliphornia-os.svg",
+    "treatment": "Typographic signature from EmailWall.tsx, matching globals.css eyebrow color, weight and tracking."
+  },
+  "nbss-proposal": {
+    "source": "https://nbss-nine.vercel.app/images/nbss-logo.png",
+    "local": "assets/brands/nbss-proposal.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "aha-deck": {
+    "source": "https://ahadeck.vercel.app/assets/aha-logo.png",
+    "local": "assets/brands/aha-deck.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "laura-sanchez-identity-deck": {
+    "source": "images/laura-sanchez/logo-onecolor.png",
+    "local": "assets/brands/laura-sanchez-identity-deck.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "date-like-a-brand-deck": {
+    "source": "images/dlab/logo-lockup-blue.png",
+    "local": "assets/brands/date-like-a-brand-deck.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "kiylas-korner": {
+    "source": "https://kiylaskorner.vercel.app/assets/kiylas-sign.png",
+    "local": "assets/brands/kiylas-korner.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "fleet-fisheries": {
+    "source": "https://static.wixstatic.com/media/e54456_2aa41b75b37943b1b490bf2466166ca4~mv2_d_4000_1283_s_2.png",
+    "local": "assets/brands/fleet-fisheries.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  },
+  "paperweight": {
+    "source": "https://pw-26.vercel.app/PW.png",
+    "local": "assets/brands/paperweight.webp",
+    "treatment": "Original source mark, contained without recoloring."
+  }
+}

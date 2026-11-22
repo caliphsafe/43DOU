@@ -1,10 +1,10 @@
-/* Visual artwork comes from the original sites and project assets. */
+/* Source-brand marks, project links and scope. */
 window.SHOWROOM_DATA = {
   "groups": [
     {
       "id": "commerce",
       "index": "01",
-      "title": "Commerce & retail",
+      "title": "E-commerce & retail",
       "subtitle": "Brands built to be experienced.",
       "intro": "Digital stores where identity, storytelling, and product discovery become one experience.",
       "short": "COMMERCE"
@@ -28,7 +28,7 @@ window.SHOWROOM_DATA = {
     {
       "id": "culture",
       "index": "04",
-      "title": "Culture & creative",
+      "title": "Events & portfolios",
       "subtitle": "Put the story front and center.",
       "intro": "Experiences built around events, artists, and creative expression.",
       "short": "CREATIVE"
@@ -44,7 +44,7 @@ window.SHOWROOM_DATA = {
     {
       "id": "lab",
       "index": "06",
-      "title": "The experimental lab",
+      "title": "Interactive experiences",
       "subtitle": "A different kind of interface.",
       "intro": "One selected interactive software environment: Caliphornia OS.",
       "short": "EXPERIMENTAL"
@@ -56,8 +56,8 @@ window.SHOWROOM_DATA = {
       "title": "NIMBA",
       "group": "commerce",
       "url": "https://nimba224.shop/",
-      "visual": "https://nimba224.shop/assets/dmba.webp",
-      "logo": "https://nimba224.shop/assets/archive/face.webp",
+      "visual": "assets/brands/nimba.webp",
+      "logo": "assets/brands/nimba.webp",
       "mode": "contain",
       "palette": [
         "#bda589",
@@ -73,15 +73,17 @@ window.SHOWROOM_DATA = {
         "Product presentation",
         "Responsive navigation"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://nimba224.shop/assets/mark.webp",
+      "surface": "#e8e1d5"
     },
     {
       "id": "overtherailco",
       "title": "OVER THE RAIL CO.",
       "group": "commerce",
       "url": "https://overtherailco.com/",
-      "visual": "https://cdn.shopify.com/s/files/1/0772/1572/7829/files/blackamericanviking.png?v=1793839452",
-      "logo": "https://overtherailco-pi.vercel.app/icon.png",
+      "visual": "assets/brands/overtherailco.webp",
+      "logo": "assets/brands/overtherailco.webp",
       "mode": "contain",
       "palette": [
         "#333b37",
@@ -97,15 +99,43 @@ window.SHOWROOM_DATA = {
         "Brand storytelling",
         "Responsive storefront"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://overtherailco-pi.vercel.app/icon.png",
+      "surface": "#182025"
+    },
+    {
+      "id": "friends-fam",
+      "title": "FRIENDS + FAMILY",
+      "group": "commerce",
+      "url": "https://friendsandfam.net/",
+      "visual": "assets/brands/friends-fam.webp",
+      "logo": "assets/brands/friends-fam.webp",
+      "mode": "contain",
+      "palette": [
+        "#624b42",
+        "#f2d4aa"
+      ],
+      "summary": "A multi-vendor online thrift store that connects independent sellers, discovery, and community events.",
+      "objective": "Give multiple vendors and their collections a cohesive digital home while keeping each recognizable.",
+      "design": "Storefront-first layouts that prioritize sellers and their merchandise rather than a generic catalogue.",
+      "experience": "Shop by vendor, discover individual shops, and access community content through one coherent interface.",
+      "deliverables": [
+        "Multi-vendor browsing",
+        "Store discovery",
+        "E-commerce UX",
+        "Responsive presentation"
+      ],
+      "kind": "website",
+      "logoSource": "https://friendsandfam.net/img/fnf.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "new-batthez",
       "title": "NEW B @ THE Z",
       "group": "culture",
       "url": "https://newbatthez.vercel.app/",
-      "visual": "https://newbatthez.vercel.app/NewB@Z_logo.png",
-      "logo": "",
+      "visual": "assets/brands/new-batthez.webp",
+      "logo": "assets/brands/new-batthez.webp",
       "mode": "contain",
       "palette": [
         "#342b33",
@@ -121,16 +151,18 @@ window.SHOWROOM_DATA = {
         "Community sponsors",
         "Responsive information design"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://newbatthez.vercel.app/NewB@Z_logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "carlos-vinyl-siding",
       "title": "CARLOS VINYL SIDING",
       "group": "services",
       "url": "https://carlos-vinyl-siding.vercel.app/",
-      "visual": "https://carlos-vinyl-siding.vercel.app/assets/projects/coastal-blue/07.jpg",
-      "logo": "",
-      "mode": "cover",
+      "visual": "assets/brands/carlos-vinyl-siding.webp",
+      "logo": "assets/brands/carlos-vinyl-siding.webp",
+      "mode": "contain",
       "palette": [
         "#557367",
         "#e6e9e0"
@@ -145,16 +177,18 @@ window.SHOWROOM_DATA = {
         "Mobile-first refinement",
         "Finished-work photography"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://carlos-vinyl-siding.vercel.app/assets/carlos-vinyl-siding-green.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "ma2k-impression",
       "title": "MA2K IMPRESSION",
       "group": "services",
       "url": "https://ma2k.vercel.app/",
-      "visual": "https://ma2k.vercel.app/assets/images/photoreal/01-apparel-hero-v2.webp",
-      "logo": "https://ma2k.vercel.app/assets/images/showcase/logo-reference.webp",
-      "mode": "cover",
+      "visual": "assets/brands/ma2k-impression.webp",
+      "logo": "assets/brands/ma2k-impression.webp",
+      "mode": "contain",
       "palette": [
         "#303a3a",
         "#f4e9d6"
@@ -169,15 +203,17 @@ window.SHOWROOM_DATA = {
         "Inquiry flow",
         "Responsive design"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://ma2k.vercel.app/assets/images/showcase/logo-reference.webp",
+      "surface": "#182025"
     },
     {
       "id": "topknotch",
       "title": "TOP KNOTCH BOXING",
       "group": "commerce",
       "url": "https://topknotch.vercel.app/",
-      "visual": "https://topknotch.vercel.app/assets/logo.png",
-      "logo": "",
+      "visual": "assets/brands/topknotch.webp",
+      "logo": "assets/brands/topknotch.webp",
       "mode": "contain",
       "palette": [
         "#222a2e",
@@ -193,16 +229,18 @@ window.SHOWROOM_DATA = {
         "Sport-focused UI",
         "Mobile layout"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://topknotch.vercel.app/assets/logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "chef-dom-wise",
       "title": "CHEF DOM WISE",
       "group": "hospitality",
       "url": "https://chefdomwise.vercel.app/",
-      "visual": "https://chefdomwise.vercel.app/images/dom_wise.png?v=3",
-      "logo": "https://chefdomwise.vercel.app/images/dom-wise-logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/chef-dom-wise.webp",
+      "logo": "assets/brands/chef-dom-wise.webp",
+      "mode": "contain",
       "palette": [
         "#7c634d",
         "#f0e2d0"
@@ -217,16 +255,18 @@ window.SHOWROOM_DATA = {
         "Editorial photography",
         "Responsive UX"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://chefdomwise.vercel.app/images/dom-wise-logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "hotbox-munchies",
       "title": "HOT BOX MUNCHIES",
       "group": "hospitality",
       "url": "https://hotboxmunchies.vercel.app/",
-      "visual": "https://hotboxmunchies.vercel.app/images/food/halal_plate.jpg",
-      "logo": "https://hotboxmunchies.vercel.app/images/logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/hotbox-munchies.webp",
+      "logo": "assets/brands/hotbox-munchies.webp",
+      "mode": "contain",
       "palette": [
         "#cb6026",
         "#1b1511"
@@ -241,16 +281,18 @@ window.SHOWROOM_DATA = {
         "Menu highlights",
         "Mobile UX"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://hotboxmunchies.vercel.app/images/logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "no-problemo",
       "title": "NO PROBLEMO",
       "group": "hospitality",
       "url": "https://noproblemo-one.vercel.app/",
-      "visual": "https://noproblemo-one.vercel.app/noprob_food.jpeg",
-      "logo": "https://noproblemo-one.vercel.app/logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/no-problemo.webp",
+      "logo": "assets/brands/no-problemo.webp",
+      "mode": "contain",
       "palette": [
         "#b23e2b",
         "#f4d0a7"
@@ -265,40 +307,18 @@ window.SHOWROOM_DATA = {
         "Community & music",
         "Mobile usability"
       ],
-      "kind": "website"
-    },
-    {
-      "id": "friends-fam",
-      "title": "FRIENDS + FAMILY",
-      "group": "commerce",
-      "url": "https://friendsandfam.net/",
-      "visual": "https://friendsandfam.net/img/stores_bg.png",
-      "logo": "",
-      "mode": "cover",
-      "palette": [
-        "#624b42",
-        "#f2d4aa"
-      ],
-      "summary": "A multi-vendor online thrift store that connects independent sellers, discovery, and community events.",
-      "objective": "Give multiple vendors and their collections a cohesive digital home while keeping each recognizable.",
-      "design": "Storefront-first layouts that prioritize sellers and their merchandise rather than a generic catalogue.",
-      "experience": "Shop by vendor, discover individual shops, and access community content through one coherent interface.",
-      "deliverables": [
-        "Multi-vendor browsing",
-        "Store discovery",
-        "E-commerce UX",
-        "Responsive presentation"
-      ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://noproblemo-one.vercel.app/logo.png",
+      "surface": "#182025"
     },
     {
       "id": "elore",
       "title": "ELÖRE ATELIER",
       "group": "commerce",
       "url": "https://elore-atelier.vercel.app/",
-      "visual": "https://elore-atelier.vercel.app/images/home/hero/hero.jpg",
-      "logo": "https://elore-atelier.vercel.app/images/elore_white.png",
-      "mode": "cover",
+      "visual": "assets/brands/elore.webp",
+      "logo": "assets/brands/elore.webp",
+      "mode": "contain",
       "palette": [
         "#a68e77",
         "#281f1b"
@@ -313,15 +333,17 @@ window.SHOWROOM_DATA = {
         "Story-led navigation",
         "Responsive UX"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://elore-atelier.vercel.app/images/elore_white.png",
+      "surface": "#182025"
     },
     {
       "id": "longevity-co",
       "title": "LONGEVITY CO.",
       "group": "commerce",
       "url": "https://longevityco.vercel.app/",
-      "visual": "https://longevityco.vercel.app/assets/site-logi.png",
-      "logo": "",
+      "visual": "assets/brands/longevity-co.webp",
+      "logo": "assets/brands/longevity-co.webp",
       "mode": "contain",
       "palette": [
         "#121314",
@@ -337,16 +359,18 @@ window.SHOWROOM_DATA = {
         "Motion-first presentation",
         "Responsive composition"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://longevityco.vercel.app/assets/site-logi.png",
+      "surface": "#182025"
     },
     {
       "id": "deep-finds",
       "title": "DEEP FINDS",
       "group": "commerce",
       "url": "https://deepfinds.vercel.app/",
-      "visual": "https://deepfinds.vercel.app/assets/images/store-wide-1.jpg",
-      "logo": "https://deepfinds.vercel.app/assets/images/deepfinds-logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/deep-finds.webp",
+      "logo": "assets/brands/deep-finds.webp",
+      "mode": "contain",
       "palette": [
         "#96856f",
         "#161d1b"
@@ -361,15 +385,17 @@ window.SHOWROOM_DATA = {
         "Store photography",
         "Responsive UX"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://deepfinds.vercel.app/assets/images/deepfinds-logo.png",
+      "surface": "#182025"
     },
     {
       "id": "dr-shine-detailing",
       "title": "DR SHINE & DETAILING",
       "group": "services",
       "url": "https://dr-detailing.vercel.app/#top",
-      "visual": "https://dr-detailing.vercel.app/assets/logo.png",
-      "logo": "",
+      "visual": "assets/brands/dr-shine-detailing.webp",
+      "logo": "assets/brands/dr-shine-detailing.webp",
       "mode": "contain",
       "palette": [
         "#1c2528",
@@ -385,16 +411,18 @@ window.SHOWROOM_DATA = {
         "Add-on presentation",
         "Responsive service layout"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://dr-detailing.vercel.app/assets/logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "beyond-the-lense",
       "title": "BEYOND THE LENS",
       "group": "culture",
       "url": "https://beyond-thelens.com/",
-      "visual": "https://beyond-thelens.com/assets/gallery/1.jpg",
-      "logo": "https://beyond-thelens.com/assets/brand/logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/beyond-the-lense.webp",
+      "logo": "assets/brands/beyond-the-lense.webp",
+      "mode": "contain",
       "palette": [
         "#302c2b",
         "#e1d9d2"
@@ -409,15 +437,17 @@ window.SHOWROOM_DATA = {
         "Session information",
         "Responsive presentation"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://beyond-thelens.com/assets/brand/logo.png",
+      "surface": "#182025"
     },
     {
       "id": "caliphornia-os",
       "title": "CALIPHORNIA OS",
       "group": "lab",
       "url": "https://caliphornia-os.vercel.app/",
-      "visual": "https://caliphornia-os.vercel.app/icons/music.png",
-      "logo": "",
+      "visual": "assets/brands/caliphornia-os.svg",
+      "logo": "assets/brands/caliphornia-os.svg",
       "mode": "contain",
       "palette": [
         "#2b466a",
@@ -433,16 +463,18 @@ window.SHOWROOM_DATA = {
         "Music & media",
         "Responsive UI"
       ],
-      "kind": "experience"
+      "kind": "experience",
+      "logoSource": "https://github.com/caliphsafe/caliphornia-os/blob/main/components/EmailWall.tsx",
+      "surface": "#182025"
     },
     {
       "id": "nbss-proposal",
       "title": "NEW BEDFORD SHIP SUPPLY",
       "group": "services",
       "url": "https://nbss-nine.vercel.app/",
-      "visual": "https://nbss-nine.vercel.app/images/chandlery.jpg",
-      "logo": "https://nbss-nine.vercel.app/images/nbss-logo.png",
-      "mode": "cover",
+      "visual": "assets/brands/nbss-proposal.webp",
+      "logo": "assets/brands/nbss-proposal.webp",
+      "mode": "contain",
       "palette": [
         "#253b4c",
         "#d4bb96"
@@ -457,15 +489,17 @@ window.SHOWROOM_DATA = {
         "Brand storytelling",
         "Multi-service website"
       ],
-      "kind": "website"
+      "kind": "website",
+      "logoSource": "https://nbss-nine.vercel.app/images/nbss-logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "aha-deck",
       "title": "AHA COLLECTORS CHALLENGE",
       "group": "decks",
       "url": "https://ahadeck.vercel.app/",
-      "visual": "https://ahadeck.vercel.app/assets/aha-logo.png",
-      "logo": "",
+      "visual": "assets/brands/aha-deck.webp",
+      "logo": "assets/brands/aha-deck.webp",
       "mode": "contain",
       "palette": [
         "#2e4350",
@@ -481,16 +515,18 @@ window.SHOWROOM_DATA = {
         "Visual narrative",
         "Interactive deck"
       ],
-      "kind": "presentation"
+      "kind": "presentation",
+      "logoSource": "https://ahadeck.vercel.app/assets/aha-logo.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "laura-sanchez-identity-deck",
       "title": "LAURA SANCHEZ / BRAND SYSTEM",
       "group": "decks",
       "url": "laura-sanchez.html",
-      "visual": "images/laura-sanchez/ls_hero.png",
-      "logo": "images/laura-sanchez/logo-onecolor.png",
-      "mode": "cover",
+      "visual": "assets/brands/laura-sanchez-identity-deck.webp",
+      "logo": "assets/brands/laura-sanchez-identity-deck.webp",
+      "mode": "contain",
       "palette": [
         "#b48b84",
         "#f6eeeb"
@@ -505,16 +541,18 @@ window.SHOWROOM_DATA = {
         "Color palette",
         "Applications"
       ],
-      "kind": "presentation"
+      "kind": "presentation",
+      "logoSource": "images/laura-sanchez/logo-onecolor.png",
+      "surface": "#e8e1d5"
     },
     {
       "id": "date-like-a-brand-deck",
       "title": "DATE LIKE A BRAND / SYSTEM",
       "group": "decks",
       "url": "dlab.html",
-      "visual": "images/dlab/dlab_hero.png",
-      "logo": "images/dlab/logo-icon.png",
-      "mode": "cover",
+      "visual": "assets/brands/date-like-a-brand-deck.webp",
+      "logo": "assets/brands/date-like-a-brand-deck.webp",
+      "mode": "contain",
       "palette": [
         "#2456a4",
         "#e6edfc"
@@ -529,7 +567,84 @@ window.SHOWROOM_DATA = {
         "Typography & patterns",
         "Presentation"
       ],
-      "kind": "presentation"
+      "kind": "presentation",
+      "logoSource": "images/dlab/logo-lockup-blue.png",
+      "surface": "#e8e1d5"
+    },
+    {
+      "id": "kiylas-korner",
+      "title": "KIYLA’S KORNER",
+      "group": "hospitality",
+      "url": "https://kiylaskorner.vercel.app/",
+      "summary": "A New Bedford food destination with an online menu and ordering experience.",
+      "objective": "Connect the personality of the neighborhood food spot with a clear route to ordering.",
+      "design": "Distinctive red branding, food photography, and a compact menu structure.",
+      "experience": "Menu browsing, item choices, and pickup or delivery entry points.",
+      "deliverables": [
+        "Menu & ordering",
+        "Restaurant storytelling",
+        "Mobile ordering"
+      ],
+      "kind": "website",
+      "palette": [
+        "#e5dfd3",
+        "#212626"
+      ],
+      "logoSource": "https://kiylaskorner.vercel.app/assets/kiylas-sign.png",
+      "logo": "assets/brands/kiylas-korner.webp",
+      "visual": "assets/brands/kiylas-korner.webp",
+      "mode": "contain",
+      "surface": "#e8e1d5"
+    },
+    {
+      "id": "fleet-fisheries",
+      "title": "FLEET FISHERIES",
+      "group": "services",
+      "url": "https://fleet-three-mu.vercel.app/",
+      "summary": "A commercial fishing and wholesale seafood website built around the fleet, products, and quality standards.",
+      "objective": "Help seafood buyers understand the company, its catch, and the vessels behind the supply.",
+      "design": "Maritime photography and a structured seafood and vessel presentation.",
+      "experience": "Explore seafood, vessel galleries, quality assurance, and company information.",
+      "deliverables": [
+        "Seafood catalog",
+        "Vessel galleries",
+        "Quality assurance"
+      ],
+      "kind": "website",
+      "palette": [
+        "#e5dfd3",
+        "#212626"
+      ],
+      "logoSource": "https://static.wixstatic.com/media/e54456_2aa41b75b37943b1b490bf2466166ca4~mv2_d_4000_1283_s_2.png",
+      "logo": "assets/brands/fleet-fisheries.webp",
+      "visual": "assets/brands/fleet-fisheries.webp",
+      "mode": "contain",
+      "surface": "#182025"
+    },
+    {
+      "id": "paperweight",
+      "title": "PAPERWEIGHT",
+      "group": "commerce",
+      "url": "https://pw-26.vercel.app/",
+      "summary": "An editorial storefront for Paperweight, bringing apparel and the stories behind it into a newspaper-inspired shopping experience.",
+      "objective": "Give the clothing cultural context while keeping the product and purchase path accessible.",
+      "design": "A newspaper masthead, archival visual references, and editorial product storytelling.",
+      "experience": "Read the story behind the collection, inspect apparel, and move into the shopping journey.",
+      "deliverables": [
+        "Editorial commerce",
+        "Product storytelling",
+        "Responsive storefront"
+      ],
+      "kind": "website",
+      "palette": [
+        "#e5dfd3",
+        "#212626"
+      ],
+      "logoSource": "https://pw-26.vercel.app/PW.png",
+      "logo": "assets/brands/paperweight.webp",
+      "visual": "assets/brands/paperweight.webp",
+      "mode": "contain",
+      "surface": "#e8e1d5"
     }
   ]
 };
